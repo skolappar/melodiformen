@@ -13,7 +13,7 @@ window.MEL = {
   NIVAER: [
     { n: 1, intro: "Nivå ett. Lyssna på melodin och hitta formen." },
     { n: 2, intro: "Nivå två. Nu är melodin fyra fraser lång." },
-    { n: 3, intro: "Nivå tre. Fem fraser och tre olika." }
+    { n: 3, intro: "Nivå tre. Nu är melodin fem fraser lång." }
   ],
   FRAGA: "Vilken form har melodin?",
   FEL: [

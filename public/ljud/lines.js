@@ -1,7 +1,7 @@
 window.__ROST = {
  "Nivå ett. Lyssna på melodin och hitta formen.": "b4b37185d2",
  "Nivå två. Nu är melodin fyra fraser lång.": "789dad927c",
- "Nivå tre. Fem fraser och tre olika.": "03fd5cb25b",
+ "Nivå tre. Nu är melodin fem fraser lång.": "599c419017",
  "Vilken form har melodin?": "105a43c0b9",
  "A A B. Första och andra frasen är lika. Den tredje är ny.": "b024125a28",
  "A B B. Först en fras, sedan två lika.": "3121b82917",
